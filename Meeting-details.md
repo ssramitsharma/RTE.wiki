@@ -6,5 +6,4 @@
 
 
 **January 23 2018**
-* To create a github project 
 * Write wiki about the progress of the work and things learned/experimented
