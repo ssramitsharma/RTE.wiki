@@ -1,3 +1,7 @@
+**February 27**
+* To try to reduce the dataset and make the code suitable for running in the 2gb GPU laptop.
+
+
 **February 20**
 * To look into the various types of word2vec approaches
 
